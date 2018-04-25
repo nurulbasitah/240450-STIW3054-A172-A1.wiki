@@ -1,4 +1,4 @@
 # UML Class Diagram
 ______________________
 
-![](https://imgur.com/UBW6qWf)
+![](https://i.imgur.com/UBW6qWf.jpg)
